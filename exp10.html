@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Profile Finder</title>
+  <link rel="stylesheet" href="exp10.css">
+</head>
+<body>
+  <div class="container">
+    <h1>GitHub Profile Finder</h1>
+
+    <div class="search-area">
+      <input type="text" id="searchInput" placeholder="Enter username or profile link">
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div id="profile" class="profile hidden">
+      <div class="avatar">
+        <img id="avatar" src="" alt="Avatar">
+      </div>
+      <div class="info">
+        <h2 id="name"></h2>
+        <p id="bio"></p>
+        <div class="stats">
+          <span>Followers: <strong id="followers"></strong></span>
+          <span>Following: <strong id="following"></strong></span>
+          <span>Repos: <strong id="repos"></strong></span>
+        </div>
+        <a id="githubLink" href="" target="_blank">View on GitHub</a>
+      </div>
+    </div>
+
+    <p id="errorMsg" class="error hidden">User not found!</p>
+  </div>
+
+  <script src="exp10.js"></script>
+</body>
+</html>
